@@ -39,3 +39,16 @@
 
 [Download the full campaign report](Melte-Campaign-Project.docx)
 
+## Creatives
+
+### Instagram Post
+![Instagram Post](MELTE%60Instagram%20Post.png)
+
+### Launch Post
+![Launch Post](MELTE%60%20Post.png)
+
+### Facebook Post
+![Facebook Post](MELTE%60%20facebook%20post.png)
+
+### 3-in-1 Stick Banner
+![3-in-1 Stick Banner](3-in-1%20stick%20ad.png)
