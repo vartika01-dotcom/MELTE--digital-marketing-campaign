@@ -39,13 +39,3 @@
 
 [Download the full campaign report](Melte-Campaign-Project.docx)
 
-## Creatives
-
-### Instagram Post
-![Instagram post](creatives/instagram-post.png)
-
-### Story Ad
-![Story ad](creatives/story-ad.png)
-
-### Facebook and LinkedIn Banner
-![Facebook and LinkedIn banner](creatives/facebook-linkedin-banner.png)
